@@ -1,0 +1,1 @@
+Nothing should ever have little mass.
